@@ -114,6 +114,74 @@ python3 identifix_agent.py tools     # list Cotlet.dev tools
 python3 identifix_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Identifix
+
+These are real jobs Identifix users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Identifix account.
+
+### Diagnosis in Direct-Hit
+
+#### Can ChatGPT or Claude find the most confirmed fixes in Identifix Direct-Hit for a vehicle and a code?
+
+Yes. With Cotlet, your agent searches Direct-Hit in your signed-in Identifix account for the vehicle and code you give and lists the top confirmed fixes with the test for each, as the screen shows them. It does not invent fixes.
+
+Ask your agent: "Find the most confirmed fixes in Direct-Hit for a 2012 Chevy Silverado with code P0300 and list the top 5 with the test that proves each."
+
+As an API endpoint: Yes. Do the search once with your agent in Cotlet and save it as an endpoint that takes a vehicle and a code, then call it from n8n, Make, Zapier or a script.
+
+#### Can ChatGPT or Claude show pattern failures in Identifix before I order a part?
+
+Yes. With Cotlet, your agent opens Confirmed Fixes in your signed-in Direct-Hit account for the car and symptom, counts the confirmed fixes listed per part and shows which tests come first. It only reads.
+
+Ask your agent: "For this car and symptom, show how many confirmed fixes Direct-Hit lists per part and which tests come first, before I order anything."
+
+#### Can ChatGPT or Claude pull a wiring diagram and repair procedure from Identifix and download them?
+
+Yes. With Cotlet, your agent opens Repair Information in your signed-in Direct-Hit account for the vehicle, finds the wiring diagram and the repair procedure you name and downloads both as files. It only reads.
+
+Ask your agent: "Pull the wiring diagram and the repair procedure for the blower motor circuit on this vehicle from Direct-Hit and download them."
+
+#### Can ChatGPT or Claude look up labor time for a list of jobs in Identifix Direct-Hit?
+
+Yes. With Cotlet, your agent looks up each job in your signed-in Direct-Hit Pro account and lists the labor time shown, and it says which jobs have no time listed. It only reads.
+
+Ask your agent: "What does Direct-Hit list as labor time for these 5 jobs on this vehicle, and which job has no time listed?"
+
+As an API endpoint: Yes. Save the lookup as an endpoint in Cotlet that takes a vehicle and a list of jobs and returns the times as JSON, and call it from n8n, Make or a script.
+
+### Estimates and scheduling
+
+#### Can ChatGPT or Claude create an estimate and an appointment in Identifix Shop Manager?
+
+Yes. With Cotlet, your agent opens Jobs in the Shop in your signed-in Shop Manager, starts a New Estimate for the customer and vehicle with your two jobs and sets the appointment. It saves a draft. Nothing is saved as final until you say yes.
+
+Ask your agent: "Create a Shop Manager estimate for this customer and vehicle with these two jobs and schedule it for Thursday 9am. Save it as a draft for my OK."
+
+### Reports and vendors
+
+#### Can ChatGPT or Claude pull my weekly numbers from Identifix Shop Manager reports into a sheet?
+
+Yes. Shop Manager reports can be viewed and exported on their own. With Cotlet, your agent runs the technician report, Payments report and receivables in your signed-in account and puts the numbers in a Google Sheet signed in in the same Cloud Browser.
+
+Ask your agent: "Pull last week's technician report, payments and receivables from Shop Manager Reports and put them in one Google Sheet."
+
+As an API endpoint: Yes. Save the weekly pull as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to add the numbers to Google Sheets.
+
+#### Can ChatGPT or Claude check which parts vendors are connected in Identifix Shop Manager?
+
+Yes. With Cotlet, your agent opens Parts, Vendors and the API Connections tab in your signed-in Shop Manager and lists which vendors, such as PartsTech, are connected and which logins have expired. It changes nothing.
+
+Ask your agent: "Check which parts vendors are connected in Shop Manager and which logins have expired. Do not change anything."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to get a list of expired vendor logins.
+
+### Account and billing
+
+#### Can ChatGPT or Claude show my Identifix subscriptions and seats and the cancel or refund route?
+
+Partly. With Cotlet, your agent reads the subscriptions and seats shown in your signed-in Identifix account and finds the support contact for billing on Identifix's contact page. Cotlet does not cancel or pay for anything.
+
+Ask your agent: "Show my Identifix subscriptions and seats, the cancel or refund route, and the support phone for billing."
+
 ## Questions from Identifix users
 
 **Does Identifix have an API?**
